@@ -1,0 +1,231 @@
+/* ===== Import Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap');
+
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f2eb;
+  color: #3b2e2a;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+  background: #8B5E3C;
+  padding: 12px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0 18px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  border-bottom: 2px solid #f0c987;
+  color: #f0c987;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #a9825a, #8B5E3C);
+  color: #fff;
+}
+
+header img {
+  border-radius: 50%;
+  width: 160px;
+  border: 5px solid #fff;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 10px 0;
+  font-size: 3rem;
+  font-family: 'Great Vibes', cursive;
+  letter-spacing: 3px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #f5e9d6;
+}
+
+/* ===== Section Cards ===== */
+section {
+  background: #fdf7f2;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+section:hover {
+  transform: translateY(-3px);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #5c3d2e;
+  border-bottom: 2px solid #cfa97e;
+  padding-bottom: 6px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+/* ===== Education Section (special) ===== */
+.education-section {
+  background: #f2e4d5;
+}
+
+.education-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.education-section ul li {
+  background: #fff;
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border-left: 5px solid #cfa97e;
+  transition: background 0.3s ease;
+}
+
+.education-section ul li:hover {
+  background: #f9efe3;
+}
+
+/* ===== Home Header ===== */
+.home-header {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(120deg, #f5efe6, #f2e4d5);
+}
+
+.home-header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  color: #5c3d2e;
+}
+
+.home-header p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: #3b2e2a;
+}
+
+.btn {
+  display: inline-block;
+  background: #8B5E3C;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #5c3a1f;
+  transform: translateY(-2px);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #5c3d2e;
+  color: #fff;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #f0c987;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* ===== Projects Grid ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 6px solid #cfa97e;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  background: #f9f2eb;
+}
+
+/* ===== Contact Form ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin: 8px 0 5px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #cfa97e;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #8B5E3C;
+  box-shadow: 0 0 5px rgba(139,94,60,0.4);
+}
